@@ -1,10 +1,9 @@
-
 # AstrBot
-_✨ 易上手的多平台 LLM 聊天机器人及开发框架（的官方文档） ✨_
 
-[查看文档](https://docs.astrbot.app/) ｜ [问题提交](https://github.com/AstrBotDevs/AstrBot/issues)
+_✨ Um chatbot LLM multiplataforma fácil de usar e uma estrutura de desenvolvimento (documentação oficial) ✨_
 
-[AstrBot](https://github.com/AstrBotDevs/AstrBot) 是一个松耦合、异步、支持多消息平台部署、具有易用的插件系统和完善的大语言模型（LLM）接入功能的聊天机器人及开发框架。
+[Consultar a documentação](https://docs.astrbot.app/) ｜ [Relatar um problema](https://github.com/AstrBotDevs/AstrBot/issues)
+
+O [AstrBot](https://github.com/AstrBotDevs/AstrBot) é um chatbot e uma estrutura de desenvolvimento com arquitetura fracamente acoplada e assíncrona, compatível com implantação em diversas plataformas de mensagens, sistema de plugins fácil de usar e integração abrangente com modelos de linguagem de grande porte (LLMs).
 
 ![image](https://github.com/user-attachments/assets/48f72a71-9456-4166-bbd2-f2a6c8cd740f)
-
