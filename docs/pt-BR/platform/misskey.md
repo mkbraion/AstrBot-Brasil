@@ -77,7 +77,7 @@ Quando esta opção está habilitada, as publicações enviadas pelo bot não pa
 ::: tip Observação
 O recurso **Chat** do Misskey não é compatível com todas as versões derivadas (*forks*) do Misskey e não permite comunicação federada entre instâncias.
 
-O suporte ao componente **Chat** foi adicionado ao Misskey na versão `v2025.4.0). Esse recurso está disponível somente na interface web do Misskey e não conta com bom suporte em aplicativos de terceiros.
+O suporte ao componente **Chat** foi adicionado ao Misskey na versão `v2025.4.0`. Esse recurso está disponível somente na interface web do Misskey e não conta com bom suporte em aplicativos de terceiros.
 :::
 
 Esta opção vem habilitada por padrão. Quando ativa, o bot responde às mensagens privadas enviadas pelos usuários no Chat do Misskey.
