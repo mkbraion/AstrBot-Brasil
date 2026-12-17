@@ -24,9 +24,9 @@ Abra **Plataformas** na WebUI, clique em **Adicionar adaptador** e selecione **D
 
 ![Captura das opções Presence Intent, Server Members Intent e Message Content Intent](https://files.astrbot.app/docs/source/images/discord/image-2.png)
 
-- **Presence Intent:** permite que o bot acesse o status de presença dos usuários.
-- **Server Members Intent:** permite que o bot acesse informações dos membros do servidor.
-- **Message Content Intent:** permite que o bot leia o conteúdo das mensagens.
+- **Presence Intent (intenção de presença):** permite que o bot acesse o status de presença dos usuários.
+- **Server Members Intent (intenção de membros do servidor):** permite que o bot acesse informações dos membros do servidor.
+- **Message Content Intent (intenção de conteúdo das mensagens):** permite que o bot leia o conteúdo das mensagens.
 
 4. Clique em **OAuth2** na barra lateral esquerda e, no **OAuth2 URL Generator**, selecione `Bot`.
 
@@ -34,7 +34,7 @@ Abra **Plataformas** na WebUI, clique em **Adicionar adaptador** e selecione **D
 
    ![Gerador de URL OAuth2](https://files.astrbot.app/docs/source/images/discord/image-6.png)
 
-   Na seção **Bot Permissions**, exibida logo abaixo, selecione as permissões necessárias. Em geral, recomenda-se habilitar:
+   Na seção **Permissões do bot (Bot Permissions)**, exibida logo abaixo, selecione as permissões necessárias. Em geral, recomenda-se habilitar:
 
    - `Send Messages`
    - `Create Public Threads`
