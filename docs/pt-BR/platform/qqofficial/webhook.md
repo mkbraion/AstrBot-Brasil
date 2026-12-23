@@ -35,6 +35,8 @@ Envio proativo de mensagens: compatível.
 > [!TIP]
 > Com o `Unified Webhook Mode`, o AstrBot gera automaticamente uma URL exclusiva para o callback Webhook. Você pode encontrá-la em `Data & Logs → Logs` ou selecionar o bot em `Platforms` e clicar em `View Webhook URL`.
 
+![Unified Webhook Mode](https://files.astrbot.app/docs/source/images/use/unified-webhook.png)
+
 ### Uso em conversas de grupo
 
 #### Adicionar a um grupo
@@ -61,7 +63,7 @@ Crie um bot, preencha o nome, a descrição e o avatar e envie a solicitação p
 
 Abra o bot criado para acessar a página de gerenciamento:
 
-![Imagem](/docs/source/images/qqofficial/image.png)
+![Imagem](https://files.astrbot.app/docs/source/images/qqofficial/image.png)
 
 ### Permitir o bot em canais, grupos e conversas privadas
 
@@ -69,7 +71,7 @@ Abra `Sandbox Configuration` para configurar um canal de teste, um grupo do QQ o
 
 Em seguida, configure os grupos do QQ, as contas do QQ para conversas privadas e os canais do QQ conforme necessário.
 
-![Imagem](/docs/source/images/qqofficial/image-1.png)
+![Imagem](https://files.astrbot.app/docs/source/images/qqofficial/image-1.png)
 
 ### Obter `appid` e `secret`
 
@@ -81,7 +83,7 @@ Se você usar a opção `One-click QR setup` da interface Web do AstrBot, poder�
 
 Abra `Development -> Development Settings`, localize a lista de permissões de IP e adicione o IP do seu servidor.
 
-![Imagem](/docs/source/images/qqofficial/image-3.png)
+![Imagem](https://files.astrbot.app/docs/source/images/qqofficial/image-3.png)
 
 > [!TIP]
 > Se você não souber o IP do servidor, execute `curl ifconfig.me` ou consulte [ip138.com](https://ip138.com/).
