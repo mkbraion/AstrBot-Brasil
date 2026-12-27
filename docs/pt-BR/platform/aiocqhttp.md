@@ -1,7 +1,7 @@
 # Conectar implementações do protocolo OneBot v11
 
 > [!TIP]
-> Se você pretende conectar o AstrBot ao QQ, recomendamos usar o [Bot Oficial do QQ (WebSockets)](/en/platform/qqofficial/websockets). Essa integração é fornecida oficialmente pelo QQ, oferece maior estabilidade e permite fazer login com um clique usando a leitura de um QR Code.
+> Se você pretende conectar o AstrBot ao QQ, recomendamos usar o [Bot Oficial do QQ (WebSockets)](/pt-BR/platform/qqofficial/websockets). Essa integração é fornecida oficialmente pelo QQ, oferece maior estabilidade e permite fazer login com um clique usando a leitura de um QR Code.
 
 O OneBot é uma interface padronizada para aplicações de bots, criada para unificar o desenvolvimento de bots em diferentes plataformas de conversa. Assim, os desenvolvedores podem implementar a lógica de negócio uma única vez e utilizá-la em várias plataformas.
 
