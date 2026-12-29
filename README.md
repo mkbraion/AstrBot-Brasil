@@ -31,7 +31,7 @@ A edição brasileira prioriza:
 
 ## Captura de tela
 
-A captura anterior mostrava a interface original em inglês e foi removida para não representar incorretamente esta edição. O painel usa português do Brasil por padrão. O catálogo pt-BR cobre todas as chaves da interface e preserva os marcadores de interpolação, com verificação automática no CI. A instalação compila o painel desta edição. Conteúdos de plugins de terceiros, respostas das APIs externas e documentação original em outros idiomas dependem de seus autores.
+A captura anterior mostrava a interface original em inglês e foi removida para não representar incorretamente esta edição. O painel usa português do Brasil por padrão. A cobertura do catálogo pt-BR continua em revisão; a existência do locale não significa que todas as telas e fluxos estejam traduzidos. A instalação compila o painel desta edição. Conteúdos de plugins de terceiros, respostas das APIs externas e documentação original em outros idiomas dependem de seus autores.
 
 ## Requisitos
 
@@ -91,7 +91,7 @@ No Windows, dentro da pasta do projeto:
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\\.venv\\Scripts\\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python main.py
