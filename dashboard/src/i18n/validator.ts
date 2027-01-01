@@ -7,7 +7,7 @@ import type { ValidationResult, ValidationError, UsageReport, TranslationStats }
 
 export class I18nValidator {
   private baseLocale: string = 'zh-CN';
-  private supportedLocales: string[] = ['zh-CN', 'en-US', 'ru-RU', 'ja-JP'];
+  private supportedLocales: string[] = ['zh-CN', 'en-US', 'pt-BR', 'ru-RU', 'ja-JP'];
 
   /**
    * Verifica a completude das traduções
